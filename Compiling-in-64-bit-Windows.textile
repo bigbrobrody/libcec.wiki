@@ -56,6 +56,10 @@ Call Stack (most recent call first):
   src/libcec/cmake/CheckPlatformSupport.cmake:197 (swig_add_module)
   src/libcec/CMakeLists.txt:133 (include)</code></pre>
 
-Test compiling just libCEC:
+Run the normal build at least once:
+<pre><code>cd windows
+./build.cmd</code></pre>
+
+The test compiling just libCEC:
 <pre><code>cd support/windows/cmake
 ./build.cmd amd64 ../../../build/cmake/amd64/ 14</code></pre>
