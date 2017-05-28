@@ -5,3 +5,7 @@ src\dotnet\src\CecSharpTester\LibCecTray\LibCECTray.csproj
 Download the SWIG zip file and unzip somewhere sensible (C:\Program Files (x86)).
 Add the SWIG director to the Windows Path environment variable.
 Start -> path -> Edit the Environment Variables -> Environment Variables -> Edit the path system variable
+
+Within libcec folder
+CD windows
+.\create-installer.cmd
