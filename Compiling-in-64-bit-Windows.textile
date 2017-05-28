@@ -59,8 +59,9 @@ Call Stack (most recent call first):
 Run the normal build at least once:
 <pre><code>cd windows
 ./build.cmd
-cd ..</code></pre>
+</code></pre>
 
 The test compiling just libCEC:
 <pre><code>cd support/windows/cmake
-./build.cmd amd64 ../../../build/cmake/amd64/ 14</code></pre>
+../support/windows/cmake/generate.cmd amd64 %GENTYPE% %MYDIR%..\ %BUILDTARGET% %TARGET% %BUILDTYPE% 14
+../support/windows/cmake/build.cmd amd64 ../../../build/cmake/amd64/ 14</code></pre>
