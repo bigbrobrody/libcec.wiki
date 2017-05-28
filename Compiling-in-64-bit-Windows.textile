@@ -58,7 +58,8 @@ Call Stack (most recent call first):
 
 Run the normal build at least once:
 <pre><code>cd windows
-./build.cmd</code></pre>
+./build.cmd
+cd ..</code></pre>
 
 The test compiling just libCEC:
 <pre><code>cd support/windows/cmake
