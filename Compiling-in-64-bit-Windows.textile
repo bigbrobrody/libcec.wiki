@@ -20,7 +20,7 @@ Changing src\platform\src\util\timeutils.h from `tz->tz_minuteswest = current.ti
 
 The following log entries (with the failed item) probably provides a clue:
 
-Visual Studio version = 14
+<pre><code>Visual Studio version = 14
 --------------------------------------
 Generating for win64 using Visual Studio 14 2015
 Generating project files for "NMake Makefiles" from C:\Users\ben\Source\Repos\libcec\windows\..\ in C:\Users\ben\Source\Repos\libcec\windows\..\build\cmake\amd64, installing to C:\Users\ben\Source\Repos\libcec\windows\..\build\amd64
@@ -54,4 +54,4 @@ CMake Deprecation Warning at C:/Program Files/CMake/share/cmake-3.8/Modules/UseS
   SWIG_ADD_MODULE is deprecated.  Use SWIG_ADD_LIBRARY instead.
 Call Stack (most recent call first):
   src/libcec/cmake/CheckPlatformSupport.cmake:197 (swig_add_module)
-  src/libcec/CMakeLists.txt:133 (include)
+  src/libcec/CMakeLists.txt:133 (include)</code></pre>
