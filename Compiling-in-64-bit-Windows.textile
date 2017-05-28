@@ -57,6 +57,5 @@ Call Stack (most recent call first):
   src/libcec/CMakeLists.txt:133 (include)</code></pre>
 
 Test compiling just libCEC:
-pre bc
-cd support/windows/cmake
-./build.cmd amd64 ../../../build/cmake/amd64/ 14
+<pre><code>cd support/windows/cmake
+./build.cmd amd64 ../../../build/cmake/amd64/ 14</code></pre>
