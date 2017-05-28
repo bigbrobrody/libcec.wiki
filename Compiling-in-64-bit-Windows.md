@@ -9,5 +9,5 @@ Start -> path -> Edit the Environment Variables -> Environment Variables -> Edit
 Install both the 32-bit and 64-bit versions of Python 3.6.x
 
 Within libcec folder
-    CD windows
-    .\create-installer.cmd
+`CD windows`
+`.\create-installer.cmd`
