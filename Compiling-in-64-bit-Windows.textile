@@ -63,5 +63,5 @@ Run the normal build at least once:
 
 The test compiling just libCEC:
 <pre><code>cd support/windows/cmake
-../support/windows/cmake/generate.cmd amd64 %GENTYPE% %MYDIR%..\ %BUILDTARGET% %TARGET% %BUILDTYPE% 14
+../support/windows/cmake/generate.cmd amd64 nmake ../ ../build/cmake/amd64 ../build/amd64 Release 14
 ../support/windows/cmake/build.cmd amd64 ../../../build/cmake/amd64/ 14</code></pre>
