@@ -55,3 +55,8 @@ CMake Deprecation Warning at C:/Program Files/CMake/share/cmake-3.8/Modules/UseS
 Call Stack (most recent call first):
   src/libcec/cmake/CheckPlatformSupport.cmake:197 (swig_add_module)
   src/libcec/CMakeLists.txt:133 (include)</code></pre>
+
+Test compiling just libCEC:
+pre bc
+cd support/windows/cmake
+./build.cmd amd64 ../../../build/cmake/amd64/ 14
