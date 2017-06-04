@@ -19,9 +19,9 @@ I am stuck with the following error:
 
 From <a href="https://social.msdn.microsoft.com/Forums/en-US/a65a9c32-0328-4430-870a-0d6ea4b24cce/hdmicec-using-visual-studio?forum=visualstudiogeneral" target="_blank">MSDN (HDMI-CEC Using Visual Studio)</a> try the following:
 You need to install the WDK, WinDbg, and associated tools from the following link:
-https://msdn.microsoft.com/en-us/windows/hardware/hh852365.aspx
+<a href="https://msdn.microsoft.com/en-us/windows/hardware/hh852365.aspx">Windows Driver Kit (WDK)</a>
 On which the following should be downloaded and installed:
-https://go.microsoft.com/fwlink/p/?LinkId=845980
+<a href="https://go.microsoft.com/fwlink/p/?LinkId=845980">WDK for Windows 10, version 1703</a>
 This will install the Windows Driver Kit (WDK). This is not yet (as of June 2017) supported in Visual Studio 2017. Note that this prevents modern Windows applications being developed in Visual Studio 2015.
 
 Changing <code>src\platform\src\util\timeutils.h</code> from <code>tz->tz_minuteswest = current.timezone</code> to <code>tz->tz_minuteswest = 0</code> allows the project to compile. I have no idea why current.timezone is throwing a syntax error. Could potentially be down to whatever version of the compiler is being used to build <code>src/libcec/CMakeFiles/_cec.dir/libcecPYTHON_wrap.cxx.obj</code>
