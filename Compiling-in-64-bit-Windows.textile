@@ -28,6 +28,8 @@ On which the following should be downloaded and installed:
 This will install the Windows Driver Kit (WDK). This is not yet (as of June 2017) supported in Visual Studio 2017. Note that this prevents Modern applications being developed in Visual Studio 2015.
 <em>The above didn't seem to help.</em>
 
+Ensure Visual Studio 2015 is installed with all elements of C++ support (under Programming Languages) and all elements under Common Tools.
+
 Changing <code>src\platform\src\util\timeutils.h</code> from <code>tz->tz_minuteswest = current.timezone</code> to <code>tz->tz_minuteswest = 0</code> allows the project to compile. I have no idea why current.timezone is throwing a syntax error. Could potentially be down to whatever version of the compiler is being used to build <code>src/libcec/CMakeFiles/_cec.dir/libcecPYTHON_wrap.cxx.obj</code>
 
 The following log entries (with the failed item) probably provides a clue:
