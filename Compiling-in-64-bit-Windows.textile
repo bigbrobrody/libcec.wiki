@@ -14,7 +14,12 @@ Within libcec folder
 
 Managed to manually set the path to 32-bit Python install (src\libcec\cmake\CheckPlatformSupport.cmake).
 
-Stuck with c:\users\ben\source\repos\libcec\build\amd64\include\p8-platform\threads\../util/timeutils.h(72): error C2059: syntax error: '('
+I am stuck with the following error:
+<code>c:\users\ben\source\repos\libcec\build\amd64\include\p8-platform\threads\../util/timeutils.h(72): error C2059: syntax error: '('</code>
+
+Try (from https://social.msdn.microsoft.com/Forums/en-US/a65a9c32-0328-4430-870a-0d6ea4b24cce/hdmicec-using-visual-studio?forum=visualstudiogeneral):
+You need to install the WDK, WinDbg, and associated tools from the following link:
+https://msdn.microsoft.com/en-us/windows/hardware/hh852365.aspx 
 
 Changing <code>src\platform\src\util\timeutils.h</code> from <code>tz->tz_minuteswest = current.timezone</code> to <code>tz->tz_minuteswest = 0</code> allows the project to compile. I have no idea why current.timezone is throwing a syntax error. Could potentially be down to whatever version of the compiler is being used to build <code>src/libcec/CMakeFiles/_cec.dir/libcecPYTHON_wrap.cxx.obj</code>
 
