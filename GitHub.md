@@ -1,6 +1,14 @@
 https://stackoverflow.com/questions/6022302/how-to-apply-unmerged-upstream-pull-requests-from-other-forks-into-my-fork
 
-Configure Git for 64-bit Notepad++
+Configure Git for Notepad++
+Run Git Bash and then
+<code>cd ~
+nano .bashrc</code>
+
+Add whichever of the following lines is appropriate to your install:
+<code>
+
+</code>
 
 
 Add the following to .git/config:
