@@ -3,11 +3,11 @@ https://stackoverflow.com/questions/6022302/how-to-apply-unmerged-upstream-pull-
 Configure Git for Notepad++
 Run Git Bash and then
 <code>cd ~
-nano .bashrc</code>
+#vim .bashrc</code>
 
-Add whichever of the following lines is appropriate to your install:
-<code>alias notepad="/c/Program\ Files\ \(x86\)/Notepad++/notepad++.exe"
-alias notepad="/c/Program\ Files/Notepad++/notepad++.exe"
+Use whichever of the following lines is appropriate to your install:
+<code>echo alias notepad="/c/Program\ Files\ \(x86\)/Notepad++/notepad++.exe" > .bashrc
+echo alias notepad="/c/Program\ Files/Notepad++/notepad++.exe" > .bashrc
 </code>
 
 
