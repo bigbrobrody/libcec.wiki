@@ -7,7 +7,8 @@ nano .bashrc</code>
 
 Add whichever of the following lines is appropriate to your install:
 <code>
-
+alias notepad="/c/Program\ Files\ \(x86\)/Notepad++/notepad++.exe"
+alias notepad="/c/Program\ Files/Notepad++/notepad++.exe"
 </code>
 
 
