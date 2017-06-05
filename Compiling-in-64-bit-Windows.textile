@@ -32,6 +32,8 @@ Ensure Visual Studio 2015 is installed with all elements of C++ support (under P
 
 Changing <code>src\platform\src\util\timeutils.h</code> from <code>tz->tz_minuteswest = current.timezone</code> to <code>tz->tz_minuteswest = 0</code> allows the project to compile. I have no idea why current.timezone is throwing a syntax error. Could potentially be down to whatever version of the compiler is being used to build <code>src/libcec/CMakeFiles/_cec.dir/libcecPYTHON_wrap.cxx.obj</code>
 
+<code>getetimeofday()</code> is called in os-types.h and os-threads.h. In both instances it is called with <code>gettimeofday(&tv, NULL);</code>. As such tz is always null so the above code modification shouldn't affect operation of the program.
+
 The following log entries (with the failed item) probably provides a clue:
 
 <pre><code>Visual Studio version = 14
