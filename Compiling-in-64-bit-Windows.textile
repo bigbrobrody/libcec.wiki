@@ -7,7 +7,10 @@ Add the SWIG directory to the Windows Path environment variable.
 Start -> path -> Edit the Environment Variables -> Environment Variables -> Edit the path system variable
 
 Install both the 32-bit and 64-bit versions of Python 3.6.x
-Do a custom install on both and select all options.
+Do a custom install on both.
+On the first screen select all options (Documentation, pip, tcl/tk and IDLE, Python test suite).
+On the second screen select all but the two debug options (Install for all users, Associate files with Python, Create shortcuts for installed applications, Add Python to environment variables, Precompile standard library).
+Leave the install location as the default <code>C:\Program Files (x86)\Python36\</code> and <code>C:\Program Files\Python36\</code> respectively.
 
 Within libcec folder 
 <pre><code>CD windows
