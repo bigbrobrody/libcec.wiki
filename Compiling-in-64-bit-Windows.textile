@@ -2,7 +2,7 @@ This fork _should_ include updated csproj files that pick up the correct version
 src\dotnet\src\CecSharpTester\CecSharpTester.csproj
 src\dotnet\src\CecSharpTester\LibCecTray\LibCECTray.csproj
 
-Download the SWIG zip file and unzip somewhere sensible (C:\Program Files (x86)).
+Download the SWIG zip file and unzip somewhere sensible <code>C:\Program Files (x86)</code>.
 Add the SWIG directory to the Windows Path environment variable.
 Start -> path -> Edit the Environment Variables -> Environment Variables -> Edit the path system variable
 
