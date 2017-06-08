@@ -18,6 +18,17 @@ Within libcec folder
 <pre><code>CD windows
 .\create-installer.cmd</code></pre>
 
+The EventGhost plugin when installed should have cec.dll in the following folder:
+<code>C:\Program Files (x86)\EventGhost\plugins\libCEC\cec</code>
+
+However, the build script does not put it in the following folders:
+<code>libcec\build\amd64\python\cec</code>
+<code>libcec\build\x86\python\cec</code>
+
+It is present in the following:
+<code>libcec\build\amd64</code>
+<code>libcec\build\x86</code>
+
 I am stuck with the following error:
 <code>c:\users\ben\source\repos\libcec\build\amd64\include\p8-platform\threads\../util/timeutils.h(72): error C2059: syntax error: '('</code>
 
