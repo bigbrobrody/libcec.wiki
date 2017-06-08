@@ -12,11 +12,11 @@ On the first screen select all options (Documentation, pip, tcl/tk and IDLE, Pyt
 On the second screen select all but the two debug options (Install for all users, Associate files with Python, Create shortcuts for installed applications, Add Python to environment variables, Precompile standard library).
 Leave the install location as the default <code>C:\Program Files (x86)\Python36\</code> and <code>C:\Program Files\Python36\</code> respectively.
 
+Finally managed to get cmake to find the 32-bit install of Python by manually setting the paths in <code>support\windows\cmake\generate.cmd</code>.
+
 Within libcec folder 
 <pre><code>CD windows
 .\create-installer.cmd</code></pre>
-
-Managed to manually set the path to 32-bit Python install (src\libcec\cmake\CheckPlatformSupport.cmake).
 
 I am stuck with the following error:
 <code>c:\users\ben\source\repos\libcec\build\amd64\include\p8-platform\threads\../util/timeutils.h(72): error C2059: syntax error: '('</code>
