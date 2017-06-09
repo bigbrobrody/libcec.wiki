@@ -29,6 +29,8 @@ It is present in the following:
 <code>libcec\build\amd64</code>
 <code>libcec\build\x86</code>
 
+Corrected this by editing <code>windows\create-installer.cmd</code>
+
 I am stuck with the following error:
 <code>c:\users\ben\source\repos\libcec\build\amd64\include\p8-platform\threads\../util/timeutils.h(72): error C2059: syntax error: '('</code>
 
