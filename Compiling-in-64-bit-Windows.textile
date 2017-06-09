@@ -7,6 +7,8 @@ Add the SWIG directory to the Windows Path environment variable.
 Start -> path -> Edit the Environment Variables -> Environment Variables -> Edit the path system variable
 
 Install both the 32-bit and 64-bit versions of Python 2.7.x (not 3.6.x as this doesn't work with EventGhost)
+Install 64-bit to the default location (<code>C:\Python27</code>).
+Install 32-bit to <code>C:\Python27-32</code>
 
 The following does not apply to Python 2.7.x (for that install for all users)
 Do a custom install on both.
