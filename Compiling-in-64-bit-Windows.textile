@@ -6,7 +6,7 @@ Download the SWIG zip file and unzip somewhere sensible <code>C:\Program Files (
 Add the SWIG directory to the Windows Path environment variable.
 Start -> path -> Edit the Environment Variables -> Environment Variables -> Edit the path system variable
 
-Install both the 32-bit and 64-bit versions of Python 3.6.x
+Install both the 32-bit and 64-bit versions of Python 2.x (not 3.6.x as this doesn't work with EventGhost)
 Do a custom install on both.
 On the first screen select all options (Documentation, pip, tcl/tk and IDLE, Python test suite).
 On the second screen select all but the two debug options (Install for all users, Associate files with Python, Create shortcuts for installed applications, Add Python to environment variables, Precompile standard library).
